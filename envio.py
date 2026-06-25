@@ -34,8 +34,7 @@ class Envio(ABC):
     
     @peso.setter
     def peso(self, peso):
-        if peso <= 0:
-            raise Exception("Peso incorrecto")
+        
         self.__peso = peso
 
     @property
