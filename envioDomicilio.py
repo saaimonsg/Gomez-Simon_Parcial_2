@@ -4,7 +4,6 @@ class EnvioDomicilio(Envio):
         super().__init__(codigo, destinatario, peso)
         self.__direccion = direccion
         self.__distancia = distanciaKm
-        self.calcularCosto()
         
     @property
     def direccion(self):

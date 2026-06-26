@@ -8,7 +8,7 @@ class Envio(ABC):
             raise Exception("Peso incorrecto")
         self.__peso = peso
         self.__estado = "PENDIENTE"
-        self.__costo = 0;
+        self.__costo = 0
 
     @property
     def codigo(self):

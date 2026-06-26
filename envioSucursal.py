@@ -4,7 +4,6 @@ class EnvioSucursal(Envio):
         super().__init__(codigo, destinatario, peso)
         self.__sucursal = sucursal
         self.__codRetiro = codRetiro
-        self.calcularCosto()
 
     @property
     def sucursal(self):

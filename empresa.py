@@ -1,3 +1,6 @@
+from envio import Envio
+
+
 class Empresa():
     def __init__(self):
         self.__envios = []
@@ -12,6 +15,7 @@ class Empresa():
     
     def mostrarCostos(self):
         for envio in self.__envios:
+            envio.calcularCosto()
             print(envio.costo)
     
     def mostrarEnviosPendientes(self):
@@ -22,5 +26,6 @@ class Empresa():
         total = 0
         for envio in self.__envios:
             if(envio.estado == "ENTREGADO"):
+                envio.calcularCosto()
                 total += envio.costo
         print(total)
